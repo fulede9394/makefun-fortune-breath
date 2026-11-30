@@ -1,8 +1,8 @@
 # Fortune in One Breath
 
 [![make.fun](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
-[![rank](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/fulede9394/makefun-fortune-cookie/rank.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
-[![reward](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/fulede9394/makefun-fortune-cookie/reward.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![rank](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/fulede9394/makefun-fortune-breath/rank.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![reward](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/fulede9394/makefun-fortune-breath/reward.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
 
 One fortune-cookie line of wisdom for a person living in 2026, written to `/output/entry.txt`:
 
